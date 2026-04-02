@@ -73,7 +73,7 @@ ridewise/
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/ridewise.git
+git clone https://github.com/dhruvaop/ridewise.git
 cd ridewise
 
 # Build the project
